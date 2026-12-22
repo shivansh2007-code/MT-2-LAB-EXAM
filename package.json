@@ -1,0 +1,22 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Cinema Ticket Booking Application - MT2 Lab Examination (Set C)",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "cinema",
+    "rest-api"
+  ],
+  "author": "shivansh2007-code",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
